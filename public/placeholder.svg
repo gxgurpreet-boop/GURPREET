@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="100%" height="100%" fill="#18181B">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#27272A"/>
+      <stop offset="100%" stop-color="#18181B"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#g)"/>
+  <circle cx="200" cy="260" r="48" fill="#3F3F46" />
+  <path d="M185 245L220 260L185 275Z" fill="#A1A1AA"/>
+  <text x="200" y="340" fill="#71717A" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1">MANGAVERSE</text>
+  <text x="200" y="370" fill="#52525B" font-family="system-ui, -apple-system, sans-serif" font-size="13" text-anchor="middle">Cover Artwork Loading</text>
+</svg>
